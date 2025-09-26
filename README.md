@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔍 InsightQL
+# 🔍 Talk2Data
 
 ### _Chat with Your Database in Natural Language_
 
@@ -18,9 +18,9 @@ _Transform the way you interact with databases using the power of AI and natural
 
 ## 🌟 Overview
 
-**InsightQL** is a revolutionary database interaction platform that bridges the gap between human language and SQL databases. Using advanced AI models and LangChain SQL Agents, it enables users to query, analyze, and manipulate databases through natural language conversations.
+**Talk2Data** is a revolutionary database interaction platform that bridges the gap between human language and SQL databases. Using advanced AI models and LangChain SQL Agents, it enables users to query, analyze, and manipulate databases through natural language conversations.
 
-Whether you're a data analyst, developer, or business user, InsightQL makes database operations accessible to everyone - no SQL expertise required!
+Whether you're a data analyst, developer, or business user, Talk2Data makes database operations accessible to everyone - no SQL expertise required!
 
 ## ✨ Key Features
 
@@ -122,7 +122,7 @@ graph TB
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/InsightQL.git
+git clone https://github.com/yourusername/Talk2Data.git
 cd InsightQL
 ```
 
@@ -265,7 +265,7 @@ npm run seed  # Loads sample data
 ### Project Structure
 
 ```
-InsightQL/
+Talk2Data/
 ├── client/                 # Next.js frontend application
 │   ├── src/
 │   │   ├── app/           # App router pages
@@ -369,17 +369,17 @@ This project is licensed under the **MIT License** - see the [LICENSE](./LICENSE
 
 ## 📞 Support & Community
 
-- 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/InsightQL/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/InsightQL/discussions)
-- 📧 **Email**: support@insightql.com
-- 🐦 **Twitter**: [@InsightQL](https://twitter.com/InsightQL)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/Talk2Data/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/Talk2Data/discussions)
+- 📧 **Email**: support@Talk2Data.com
+- 🐦 **Twitter**: [@Talk2Data](https://twitter.com/Talk2Data)
 
 ---
 
 <div align="center">
 
-**⭐ If you find InsightQL helpful, please consider giving it a star on GitHub! ⭐**
+**⭐ If you find Talk2Data helpful, please consider giving it a star on GitHub! ⭐**
 
-Made with ❤️ by the InsightQL Team
+Made with ❤️ by the Talk2Data Team
 
 </div>
