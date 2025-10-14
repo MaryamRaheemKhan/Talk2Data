@@ -1,7 +1,7 @@
-import { ValidationPipe } from '@nestjs/common';
-import { NestFactory } from '@nestjs/core';
-import { AppModule } from './app.module';
-import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
+import { ValidationPipe } from '@nestjs/common'; //Provides core NestJS decorators, validation, and logging utilities
+import { NestFactory } from '@nestjs/core';  //Core package to create and bootstrap the Nest app
+import { AppModule } from './app.module';//The root module that wires up all parts of your app
+import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger'; //Auto-generates Swagger/OpenAPI documentation
 import { Logger } from '@nestjs/common';
 import * as dotenv from 'dotenv';
 
@@ -43,7 +43,7 @@ async function bootstrap() {
       whitelist: true,
       forbidNonWhitelisted: true,
     }),
-  );
+  );  //validation pipe to ensure the incoming requests are valid
 
   await app.listen(5000 || process.env.PORT);
 }

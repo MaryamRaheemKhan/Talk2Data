@@ -10,7 +10,8 @@ import { AiModule } from './ai/ai.module';
 import { AuthModule } from './auth/auth.module';
 import { UserModule } from './user/user.module';
 import { RestorePgModule } from './restore-pg/restore-pg.module';
-
+//main configuration hub of your NestJS application
+//connects to MongoDB,configures the environment variables and registers all the features and dec
 @Module({
   imports: [
     ConfigModule.forRoot({
@@ -25,8 +26,8 @@ import { RestorePgModule } from './restore-pg/restore-pg.module';
     UserModule,
     RestorePgModule,
   ],
-  controllers: [AppController],
-  providers: [AppService],
+  controllers: [AppController],  //handles incoming requests and returns responses
+  providers: [AppService],  //registers services that contain your core business logic
   exports: [ConfigModule],
 })
 export class AppModule {}
